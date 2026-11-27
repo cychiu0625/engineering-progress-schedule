@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工程進度表｜學習單｜AI 系統開發入門班</title>
+<style>
+:root{--ink:#1f2933;--mut:#5f6b7a;--line:#d9dee5;--brand:#0b4f8a;--hum:#e67700}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#fff;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;line-height:1.45;font-size:12.5px}
+.page{width:100%;max-width:1120px;margin:0 auto;padding:10px 14px 8px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:6px;border-bottom:2.5px solid var(--brand);margin-bottom:8px}
+h1{font-size:18px;margin:0;color:var(--brand);white-space:nowrap}
+.purpose{font-size:12px;color:var(--mut);margin:2px 0 0}
+.meta{font-size:11px;color:var(--mut);text-align:right}
+.card{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.card-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.card-h h3{margin:0;font-size:15px}
+.badge{background:var(--brand);color:#fff;border-radius:5px;padding:1px 8px;font-size:11px;font-weight:700}
+.tag{background:#eef2f7;color:var(--mut);border-radius:14px;padding:1px 8px;font-size:11px}
+table.fields{width:100%;border-collapse:collapse;font-size:11.5px}
+.fields th,.fields td{border:1px solid var(--line);padding:5px 8px;vertical-align:top;text-align:left}
+.fields th{width:18%;background:#f7f9fc;font-weight:700;white-space:nowrap}
+.no{display:inline-block;min-width:16px;height:16px;line-height:16px;text-align:center;border-radius:50%;background:var(--brand);color:#fff;font-size:10px;margin-right:4px}
+.hint{color:#8a94a3;font-size:11px}
+.blank{min-height:36px;border-bottom:1px dashed #b8c0cc;margin-top:4px}
+.flowwrap{margin-top:6px;border:1px solid var(--line);border-radius:8px;padding:4px 6px 2px;background:#fff}
+.flowcap{font-weight:700;font-size:12px;margin-bottom:2px}
+svg.flow{display:block;width:100%;height:auto}
+svg .t1{font-size:13px;font-weight:700;fill:#1f2933}
+svg .t2{font-size:11px;fill:#495057}
+svg .lg{font-size:11px;fill:#495057}
+svg .hd{font-size:12px;font-weight:700;fill:#3b7dd8}
+svg .hk{font-size:12px;font-weight:700;fill:#e67700}
+svg .ok{font-size:11px;font-weight:700;fill:#2b8a3e}
+svg .ng{font-size:11px;font-weight:700;fill:#c92a2a}
+svg .rt{font-size:11px;fill:#868e96}
+svg text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+.legend-note{font-size:10.5px;color:var(--mut);margin:0 0 6px}
+.hl{color:var(--hum);font-weight:700}
+footer{margin-top:4px;padding-top:3px;border-top:1px solid var(--line);text-align:right;color:var(--mut);font-size:10px}
+@page{size:A4 landscape;margin:8mm 8mm}
+@media print{
+ body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .page{max-width:none;padding:0;width:100%}
+ .card,.flowwrap{border-color:#bbb}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media screen{
+ body{background:#e8ecf1;padding:16px 0}
+ .page{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);border-radius:6px}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="top">
+  <div>
+    <h1>每週最耗時的重複工作｜學習單</h1>
+    <p class="purpose">用一張表，把「每週一直重複、很花時間」的工作說清楚，作為課程專案的起點。</p>
+  </div>
+  <p class="meta">大躍 Northgo｜AI 系統開發入門班｜講師：黃燕忠（AI發展顧問）</p>
+</div>
+<p class="legend-note">流程圖：藍＝輸入、紫＝AI／自動化、<span class="hl">橘粗框＝人工檢查點</span>、綠＝產出、紅虛線＝例外／出錯。</p>
+
+<section class="card">
+<header class="card-h"><span class="badge">學員作業</span><h3>工程進度表</h3><span class="tag">待填</span></header>
+<table class="fields">
+<tr><th><span class="no">0</span>主題名稱</th><td><b>工程進度表</b></td></tr>
+<tr><th><span class="no">1</span>誰在做、每週多久？</th><td><div class="hint">誰（職稱／部門）？一週做幾次？每次多久？</div><div class="blank"></div></td></tr>
+<tr><th><span class="no">2</span>輸入：資料從哪來？格式一致嗎？</th><td><div class="hint">資料從哪裡來（Email、LINE、Excel、PDF、系統…）？每次格式都一樣嗎？</div><div class="blank"></div></td></tr>
+<tr><th><span class="no">3</span>輸出：要交出什麼？怎樣算做對？</th><td><div class="hint">交給誰？什麼格式？用哪幾點檢查「做對了」？</div><div class="blank"></div></td></tr>
+<tr><th><span class="no">4</span>何時要人接手？出錯誰負責？</th><td><div class="hint">哪些情況 AI 不能自己決定？出錯時找誰？</div><div class="blank"></div></td></tr>
+</table>
+
+<div class="flowwrap"><div class="flowcap"><span class="no">5</span>工作流程圖</div>
+<svg class="flow" viewBox="0 0 1080 320" width="100%" role="img" aria-label="工程進度表流程骨架" xmlns="http://www.w3.org/2000/svg">
+<title>工程進度表流程骨架</title>
+<defs>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/></marker>
+</defs>
+<rect x="0" y="0" width="1080" height="320" fill="#fff"/>
+<rect x="20" y="8" width="14" height="14" rx="3" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.5"/><text x="40" y="19" class="lg">輸入資料</text>
+<rect x="130" y="8" width="14" height="14" rx="3" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.5"/><text x="150" y="19" class="lg">AI／自動化</text>
+<rect x="250" y="8" width="14" height="14" rx="3" fill="#fff1db" stroke="#e67700" stroke-width="2.5"/><text x="270" y="19" class="lg">人工檢查點</text>
+<rect x="370" y="8" width="14" height="14" rx="3" fill="#e6f6ea" stroke="#2b8a3e" stroke-width="1.5"/><text x="390" y="19" class="lg">產出</text>
+<rect x="450" y="8" width="14" height="14" rx="3" fill="#fdecee" stroke="#d6336c" stroke-width="1.5"/><text x="470" y="19" class="lg">例外／出錯</text>
+
+<text x="115" y="52" text-anchor="middle" class="hd">輸入</text>
+<rect x="20" y="60" width="190" height="48" rx="8" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.8"/><text x="115" y="80" text-anchor="middle" class="t1">輸入 ①</text><text x="115" y="96" text-anchor="middle" class="t2">（待填）</text>
+<line x1="210" y1="84" x2="268" y2="124" stroke="#555" stroke-width="1.8" marker-end="url(#aa)"/>
+<rect x="20" y="118" width="190" height="48" rx="8" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.8"/><text x="115" y="138" text-anchor="middle" class="t1">輸入 ②</text><text x="115" y="154" text-anchor="middle" class="t2">（待填）</text>
+<line x1="210" y1="142" x2="268" y2="124" stroke="#555" stroke-width="1.8" marker-end="url(#aa)"/>
+
+<rect x="270" y="84" width="155" height="80" rx="8" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.8"/><text x="347.5" y="116" text-anchor="middle" class="t1">步驟 1</text><text x="347.5" y="136" text-anchor="middle" class="t2">AI／自動化</text>
+<rect x="455" y="84" width="155" height="80" rx="8" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.8"/><text x="532.5" y="116" text-anchor="middle" class="t1">步驟 2</text><text x="532.5" y="136" text-anchor="middle" class="t2">AI／自動化</text>
+<line x1="425" y1="124" x2="453" y2="124" stroke="#555" stroke-width="1.8" marker-end="url(#aa)"/>
+<rect x="640" y="84" width="155" height="80" rx="8" fill="#fff1db" stroke="#e67700" stroke-width="3"/><text x="717.5" y="116" text-anchor="middle" class="t1">人工檢查</text><text x="717.5" y="136" text-anchor="middle" class="t2">誰看？看什麼？</text>
+<line x1="610" y1="124" x2="638" y2="124" stroke="#555" stroke-width="1.8" marker-end="url(#aa)"/>
+<rect x="825" y="84" width="155" height="80" rx="8" fill="#e6f6ea" stroke="#2b8a3e" stroke-width="1.8"/><text x="902.5" y="116" text-anchor="middle" class="t1">產出</text><text x="902.5" y="136" text-anchor="middle" class="t2">交給誰？</text>
+<line x1="795" y1="124" x2="823" y2="124" stroke="#555" stroke-width="1.8" marker-end="url(#aa)"/>
+<text x="809" y="112" text-anchor="middle" class="ok">通過</text>
+<text x="717.5" y="74" text-anchor="middle" class="hk">★ 人工把關</text>
+
+<rect x="270" y="220" width="340" height="58" rx="8" fill="#fdecee" stroke="#d6336c" stroke-width="1.8" stroke-dasharray="6 4"/><text x="440" y="243" text-anchor="middle" class="t1">出錯情況</text><text x="440" y="262" text-anchor="middle" class="t2">（待填）</text>
+<line x1="347.5" y1="164" x2="347.5" y2="218" stroke="#c92a2a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ra)"/>
+<line x1="532.5" y1="164" x2="532.5" y2="218" stroke="#c92a2a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ra)"/>
+<rect x="640" y="220" width="200" height="58" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.8"/><text x="740" y="243" text-anchor="middle" class="t1">負責人</text><text x="740" y="262" text-anchor="middle" class="t2">（待填）</text>
+<line x1="610" y1="249" x2="638" y2="249" stroke="#c92a2a" stroke-width="1.8" marker-end="url(#ra)"/>
+<line x1="717.5" y1="164" x2="717.5" y2="218" stroke="#c92a2a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ra)"/>
+<text x="728" y="194" class="ng">不通過 → 退回</text>
+<polyline points="840,249 860,249 860,295 250,295 250,144 268,144" fill="none" stroke="#868e96" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#aa)"/>
+<text x="555" y="312" text-anchor="middle" class="rt">補正後重新送回流程</text>
+</svg>
+</div>
+</section>
+<footer>AIDC.work ｜ 黃燕忠｜AI發展顧問 ｜ v0.1.0</footer>
+</main>
+</body>
+</html>

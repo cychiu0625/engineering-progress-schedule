@@ -1,0 +1,22 @@
+# Local / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Secrets & env
+.env
+.env.*
+.dev.vars
+
+# Client project data (do not publish)
+Data/
+
+# Large course PDFs / local output
+Output/
+*.pdf
+
+# Node / build
+node_modules/
+dist/
+.wrangler/
