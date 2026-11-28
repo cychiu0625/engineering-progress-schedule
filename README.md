@@ -1,10 +1,12 @@
-# 工程進度表｜學習單
+# 每週專案設計進度表彙總｜學習單
 
-AI 系統開發入門班作業：每週最耗時的重複工作 — **工程進度表**。
+AI 系統開發入門班作業：每週最耗時的重複工作 — **每週專案設計進度表彙總**。
 
 - 版本：見 [`VERSION`](./VERSION)
-- 學習單：[`engineering-progress-schedule-sheet.html`](./engineering-progress-schedule-sheet.html)
-- 線上：https://cychiu0625.github.io/engineering-progress-schedule/
+- 學習單（填妥）：[`weekly-design-progress-summary-sheet.html`](./weekly-design-progress-summary-sheet.html)
+- 文字稿：[`每週專案設計進度表彙總.md`](./每週專案設計進度表彙總.md)
+- 工作流程圖：[`assets/weekly-design-progress-flowchart.jpg`](./assets/weekly-design-progress-flowchart.jpg)
+- 空白範本（老師上課用）：[`weekly-repetitive-work-blank.html`](./weekly-repetitive-work-blank.html)
 
 ## 本機預覽
 
