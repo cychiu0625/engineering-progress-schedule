@@ -8,127 +8,175 @@
 :root{--ink:#1f2933;--mut:#5f6b7a;--line:#d9dee5;--brand:#0b4f8a;--hum:#e67700}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{background:#e8ecf1;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;line-height:1.55;font-size:14px}
-.page{max-width:920px;margin:24px auto;padding:22px 22px 16px;background:#fff;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}
-.eyebrow{font-size:13px;color:var(--mut);margin:0 0 8px}
-.card-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.card-h h1{margin:0;font-size:24px;color:var(--ink);font-weight:800}
-.badge{background:var(--brand);color:#fff;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:700}
-.tag{background:#eef2f7;color:var(--mut);border-radius:14px;padding:2px 10px;font-size:12px}
-table.fields{width:100%;border-collapse:collapse;font-size:14px}
-.fields th,.fields td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
-.fields th{width:26%;background:#f3f6fa;font-weight:700;color:var(--ink)}
-.no{display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background:var(--brand);color:#fff;font-size:11px;margin-right:6px}
-.fields td ul{margin:4px 0 0;padding-left:20px}
-.fields td li{margin:2px 0}
-.fields td p{margin:0 0 6px}
-.fields td p:last-child{margin-bottom:0}
-.sub{color:var(--mut);font-size:13px}
-.flowwrap{margin-top:0;border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;padding:12px;background:#fafbfc}
-.flowcap{font-weight:700;font-size:14px;margin-bottom:8px}
-.legend{display:flex;flex-wrap:wrap;gap:10px 14px;font-size:12px;color:#495057;margin-bottom:10px}
-.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:5px;vertical-align:-2px;border:1.5px solid}
-.legend .start{background:#1e3a5f;border-color:#1e3a5f}
-.legend .sop{background:#d6eaf8;border-color:#3498db}
-.legend .dec{background:#fef9e7;border-color:#f1c40f;border-radius:2px;transform:rotate(45deg);width:11px;height:11px}
-.legend .hum{background:#fdecea;border-color:#e74c3c;border-width:2px}
-.flowimg{display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:8px;background:#fff}
-footer{margin-top:14px;padding-top:8px;border-top:1px solid var(--line);text-align:right;color:var(--mut);font-size:12px}
-@media (max-width:640px){
- .page{margin:0;border-radius:0;padding:16px 12px}
- .fields th{width:34%}
- .card-h h1{font-size:20px}
-}
-@page{size:A4;margin:12mm 10mm}
+body{background:#fff;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;line-height:1.4;font-size:11.5px}
+.page{width:100%;max-width:794px;margin:0 auto;padding:10px 14px 6px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-bottom:5px;border-bottom:2.5px solid var(--brand);margin-bottom:6px}
+h1{font-size:16px;margin:0;color:var(--brand)}
+.purpose{font-size:11px;color:var(--mut);margin:2px 0 0}
+.meta{font-size:10px;color:var(--mut);text-align:right}
+.legend-note{font-size:10px;color:var(--mut);margin:0 0 5px}
+.hl{color:var(--hum);font-weight:700}
+.card{border:1px solid var(--line);border-radius:7px;padding:6px 8px}
+.card-h{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:5px}
+.card-h h3{margin:0;font-size:13.5px}
+.badge{background:var(--brand);color:#fff;border-radius:4px;padding:1px 7px;font-size:10px;font-weight:700}
+.tag{background:#eef2f7;color:var(--mut);border-radius:12px;padding:1px 7px;font-size:10px}
+table.fields{width:100%;border-collapse:collapse;font-size:10.5px}
+.fields th,.fields td{border:1px solid var(--line);padding:4px 7px;vertical-align:top;text-align:left}
+.fields th{width:20%;background:#f7f9fc;font-weight:700;white-space:nowrap}
+.no{display:inline-block;min-width:15px;height:15px;line-height:15px;text-align:center;border-radius:50%;background:var(--brand);color:#fff;font-size:9px;margin-right:3px}
+.flowwrap{margin-top:5px;border:1px solid var(--line);border-radius:7px;padding:3px 5px 2px;background:#fff}
+.flowcap{font-weight:700;font-size:11px;margin-bottom:1px}
+svg.flow{display:block;width:100%;height:auto;max-height:520px}
+svg .t1{font-size:12px;font-weight:700;fill:#1f2933}
+svg .t2{font-size:10px;fill:#495057}
+svg .lg{font-size:10px;fill:#495057}
+svg .hd{font-size:11px;font-weight:700;fill:#3b7dd8}
+svg .hk{font-size:11px;font-weight:700;fill:#e67700}
+svg .ok{font-size:10px;font-weight:700;fill:#2b8a3e}
+svg .ng{font-size:10px;font-weight:700;fill:#c92a2a}
+svg .rt{font-size:10px;fill:#868e96}
+svg .tw{font-size:12px;font-weight:700;fill:#fff}
+svg text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}
+footer{margin-top:3px;padding-top:2px;border-top:1px solid var(--line);text-align:right;color:var(--mut);font-size:9.5px}
+@page{size:A4 portrait;margin:8mm 9mm}
 @media print{
- body{background:#fff}
- .page{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0}
- .fields tr{break-inside:avoid}
- .flowwrap{break-before:page}
- *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{width:210mm;height:297mm}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{max-width:none;width:100%;height:100%;padding:0;margin:0;overflow:hidden}
+  .card,.flowwrap{border-color:#bbb}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media screen{
+  body{background:#e8ecf1;padding:16px 0}
+  .page{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.08);border-radius:6px;min-height:1123px}
 }
 </style>
 </head>
 <body>
 <main class="page">
-<p class="eyebrow">大躍 Northgo｜AI 系統開發入門班｜講師：黃燕忠（AI發展顧問）｜填好的學習單</p>
-<header class="card-h">
-  <span class="badge">我的專案</span>
-  <h1>每週專案設計進度表彙總</h1>
-  <span class="tag">專案經理（PM）</span>
-</header>
+<div class="top">
+  <div>
+    <h1>每週最耗時的重複工作｜學習單</h1>
+    <p class="purpose">用一張表，把「每週一直重複、很花時間」的工作說清楚，作為課程專案的起點。</p>
+  </div>
+  <p class="meta">大躍 Northgo｜AI 系統開發入門班<br>講師：黃燕忠（AI發展顧問）</p>
+</div>
+<p class="legend-note">流程圖：藍＝輸入、紫＝整理／產出步驟、<span class="hl">橘粗框＝人工檢查點</span>、綠＝產出、紅＝例外／主持建築師接手。</p>
 
+<section class="card">
+<header class="card-h"><span class="badge">學員作業</span><h3>每週專案設計進度表彙總</h3><span class="tag">專案經理（PM）</span></header>
 <table class="fields">
-<tr>
-  <th><span class="no">0</span>主題名稱</th>
-  <td><b>每週專案設計進度表彙總</b><br><span class="sub">建築師事務所｜各設計階段（概念／方案／細部／協助發包）與施工階段圖說送審之 PM 管理範疇</span></td>
-</tr>
-<tr>
-  <th><span class="no">1</span>誰在做、每週多久？</th>
-  <td>
-    <p><b>執行者：</b>專案經理（PM）</p>
-    <p><b>耗費時間：</b>每週五下午固定，約 <b>3 小時</b>（盤點各設計階段完成率、彙整顧問圖面介面與審查送審紀錄）。</p>
-  </td>
-</tr>
-<tr>
-  <th><span class="no">2</span>輸入：資料從哪來？格式一致嗎？</th>
-  <td>
-    <p><b>資料來源：</b></p>
-    <ul>
-      <li>內部設計團隊在各階段（概念設計、方案設計、細部設計、協助發包）的圖檔進度回報</li>
-      <li>複委託設計顧問（結構、機電等）寄回的圖面介面與檢討意見</li>
-      <li>施工階段營造廠送審之施工圖與材料審查紀錄</li>
-    </ul>
-    <p style="margin-top:8px"><b>格式一致性：不一致。</b>包含 AutoCAD／Revit 圖檔清單、顧問 PDF 檢討意見、營造廠送審追蹤表，以及各類通訊軟體的零碎反饋，需由 PM 人工整理並統一換算為進度數據。</p>
-  </td>
-</tr>
-<tr>
-  <th><span class="no">3</span>輸出：要交出什麼？怎樣算做對？</th>
-  <td>
-    <p><b>交付成果：</b></p>
-    <ul>
-      <li>標準化《每週專案設計進度表》（Excel／PDF）</li>
-      <li>《設計進度摘要 Email》發送給業主與專案團隊</li>
-    </ul>
-    <p style="margin-top:8px"><b>驗收標準（怎樣算做對）：</b></p>
-    <ul>
-      <li>各設計階段（概念、方案、細部、發包）預定與實際完成比例計算精準，關鍵里程碑日期無誤</li>
-      <li>施工階段營造廠圖說與材料送審狀態（核定、退件、待審）完整登錄，無遺漏逾期未審項目</li>
-      <li>數據與實際圖檔產出狀態 100% 吻合，無漏抓或誤植</li>
-    </ul>
-  </td>
-</tr>
-<tr>
-  <th><span class="no">4</span>何時要人接手？出錯誰負責？</th>
-  <td>
-    <p><b>必須人接手（例外處理／專業判斷）：</b></p>
-    <ul>
-      <li><b>重大設計變更：</b>業主提出大幅度修改，影響原定設計方向或時程</li>
-      <li><b>觸及法規紅線：</b>涉及建蔽率、容積率、消防或都審等法規限制，需專業判斷</li>
-      <li><b>送審退件爭議：</b>營造廠提送之施工圖或材料不符設計規範，產生退件與修正爭議</li>
-    </ul>
-    <p style="margin-top:6px">以上均由 <b>主持建築師</b>親自評估法規與設計專業，並出面與業主或營造廠協商定案。</p>
-    <p style="margin-top:8px"><b>出錯權責：</b>資料漏抓、送審狀態漏登或進度數據誤植 → 由負責彙整把關的 <b>專案經理（PM）</b>修正並補發週報。</p>
-  </td>
-</tr>
-<tr>
-  <th><span class="no">5</span>工作流程圖</th>
-  <td>開始（每週五下午）→ 設計與送審資料收集 → 數據整理與清洗 → 設計與法規檢核（重大變更／法規紅線／退件爭議則主持建築師接手）→ 產出與更新設計進度 → PM 人工最終確認 → 發送設計進度週報給業主與專案團隊</td>
-</tr>
+<tr><th><span class="no">0</span>主題名稱</th><td><b>每週專案設計進度表彙總</b> — 各設計階段（概念／方案／細部／協助發包）與施工階段圖說送審之 PM 管理範疇</td></tr>
+<tr><th><span class="no">1</span>誰在做、每週多久？</th><td><b>執行者：</b>專案經理（PM）。<b>時程：</b>每週五下午固定，約 <b>3 小時</b>（盤點各設計階段完成率、彙整顧問圖面介面與審查送審紀錄）。</td></tr>
+<tr><th><span class="no">2</span>輸入：資料從哪來？格式一致嗎？</th><td><b>來源：</b>①內部設計團隊各階段圖檔進度回報；②複委託顧問（結構、機電）圖面介面與檢討意見；③營造廠施工圖與材料送審紀錄。<b>格式不一致：</b>AutoCAD／Revit 清單、顧問 PDF、送審追蹤表、通訊軟體零碎訊息，需 PM 人工整理並換算為進度數據。</td></tr>
+<tr><th><span class="no">3</span>輸出：要交出什麼？怎樣算做對？</th><td><b>交付：</b>①《每週專案設計進度表》（Excel／PDF）；②《設計進度摘要 Email》給業主與專案團隊。<b>做對：</b>①各階段預定／實際完成比例與里程碑精準；②送審狀態（核定／退件／待審）完整、無逾期漏登；③數據與圖檔現況 100% 吻合。</td></tr>
+<tr><th><span class="no">4</span>何時要人接手？出錯誰負責？</th><td><b>必須人接手（主持建築師）：</b>重大設計變更；法規紅線（建蔽／容積／消防／都審）；送審退件爭議。<b>出錯權責：</b>資料漏抓、送審漏登、進度誤植 → <b>PM</b> 修正並補發週報。</td></tr>
 </table>
 
-<div class="flowwrap">
-  <div class="flowcap"><span class="no">5</span>工作流程圖｜每週專案設計進度表彙總</div>
-  <div class="legend">
-    <span><i class="start"></i>開始／結束</span>
-    <span><i class="sop"></i>標準作業（SOP）</span>
-    <span><i class="dec"></i>人機協作判斷</span>
-    <span><i class="hum"></i>主持建築師接手</span>
-  </div>
-  <img class="flowimg" src="assets/weekly-design-progress-flowchart.jpg" width="720" height="964" alt="每週專案設計進度表彙總 — 工作流程圖：每週五下午開始，經資料收集、數據清洗、設計與法規檢核（必要時主持建築師接手）、產出進度表與摘要 Email、PM 最終確認後發送週報">
-</div>
+<div class="flowwrap"><div class="flowcap"><span class="no">5</span>工作流程圖</div>
+<svg class="flow" viewBox="0 0 760 620" width="100%" role="img" aria-label="每週專案設計進度表彙總工作流程" xmlns="http://www.w3.org/2000/svg">
+<title>每週專案設計進度表彙總 — 工作流程圖</title>
+<defs>
+<marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<marker id="ra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="620" fill="#fff"/>
 
-<footer>AIDC.work ｜ 黃燕忠｜AI發展顧問 ｜ v0.2.0</footer>
+<!-- legend -->
+<rect x="16" y="8" width="12" height="12" rx="2" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.4"/><text x="32" y="18" class="lg">輸入</text>
+<rect x="78" y="8" width="12" height="12" rx="2" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.4"/><text x="94" y="18" class="lg">整理／產出</text>
+<rect x="172" y="8" width="12" height="12" rx="2" fill="#fff1db" stroke="#e67700" stroke-width="2.2"/><text x="188" y="18" class="lg">人工把關</text>
+<rect x="256" y="8" width="12" height="12" rx="2" fill="#e6f6ea" stroke="#2b8a3e" stroke-width="1.4"/><text x="272" y="18" class="lg">產出</text>
+<rect x="320" y="8" width="12" height="12" rx="2" fill="#fdecee" stroke="#d6336c" stroke-width="1.4"/><text x="336" y="18" class="lg">例外／建築師接手</text>
+
+<!-- inputs -->
+<text x="108" y="48" text-anchor="middle" class="hd">輸入</text>
+<rect x="16" y="56" width="184" height="42" rx="7" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.6"/>
+<text x="108" y="73" text-anchor="middle" class="t1">內部設計進度</text>
+<text x="108" y="88" text-anchor="middle" class="t2">概念／方案／細部／發包</text>
+
+<rect x="16" y="106" width="184" height="42" rx="7" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.6"/>
+<text x="108" y="123" text-anchor="middle" class="t1">顧問圖面介面</text>
+<text x="108" y="138" text-anchor="middle" class="t2">結構／機電檢討意見</text>
+
+<rect x="16" y="156" width="184" height="42" rx="7" fill="#e8f1fb" stroke="#3b7dd8" stroke-width="1.6"/>
+<text x="108" y="173" text-anchor="middle" class="t1">營造廠送審紀錄</text>
+<text x="108" y="188" text-anchor="middle" class="t2">施工圖／材料審查</text>
+
+<line x1="200" y1="77" x2="248" y2="118" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+<line x1="200" y1="127" x2="248" y2="128" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+<line x1="200" y1="177" x2="248" y2="138" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+
+<!-- main flow vertical-ish but compact columns -->
+<!-- start -->
+<rect x="250" y="40" width="260" height="36" rx="16" fill="#1e3a5f" stroke="#1e3a5f"/>
+<text x="380" y="62" text-anchor="middle" class="tw">開始：每週五下午</text>
+<line x1="380" y1="76" x2="380" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+
+<!-- step 1 -->
+<rect x="250" y="100" width="260" height="52" rx="8" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.6"/>
+<text x="380" y="122" text-anchor="middle" class="t1">① 設計與送審資料收集</text>
+<text x="380" y="139" text-anchor="middle" class="t2">彙整內部／顧問／營造廠輸入</text>
+<line x1="380" y1="152" x2="380" y2="172" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+
+<!-- step 2 -->
+<rect x="250" y="174" width="260" height="52" rx="8" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.6"/>
+<text x="380" y="196" text-anchor="middle" class="t1">② 數據整理與清洗</text>
+<text x="380" y="213" text-anchor="middle" class="t2">換算各階段完成率與送審狀態</text>
+<line x1="380" y1="226" x2="380" y2="246" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+
+<!-- step 3 decision -->
+<polygon points="380,248 470,288 380,328 290,288" fill="#fff8e1" stroke="#f1c40f" stroke-width="1.8"/>
+<text x="380" y="282" text-anchor="middle" class="t1">③ 設計與法規檢核</text>
+<text x="380" y="298" text-anchor="middle" class="t2">變更／紅線／退件？</text>
+
+<!-- yes branch to right -->
+<line x1="470" y1="288" x2="548" y2="288" stroke="#c92a2a" stroke-width="1.6" marker-end="url(#ra)"/>
+<text x="500" y="280" class="ng">是</text>
+<rect x="550" y="250" width="190" height="76" rx="8" fill="#fdecee" stroke="#d6336c" stroke-width="1.8"/>
+<text x="645" y="274" text-anchor="middle" class="t1">【必須人接手】</text>
+<text x="645" y="292" text-anchor="middle" class="t2">主持建築師評估協商</text>
+<text x="645" y="308" text-anchor="middle" class="t2">法規／變更／退件爭議</text>
+<!-- rejoin -->
+<line x1="645" y1="326" x2="645" y2="370" stroke="#c92a2a" stroke-width="1.6"/>
+<line x1="645" y1="370" x2="420" y2="370" stroke="#c92a2a" stroke-width="1.6" marker-end="url(#ra)"/>
+
+<!-- no down -->
+<line x1="380" y1="328" x2="380" y2="360" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+<text x="392" y="348" class="ok">否</text>
+
+<!-- step 4 -->
+<rect x="250" y="362" width="260" height="52" rx="8" fill="#f1ecfb" stroke="#7a52c7" stroke-width="1.6"/>
+<text x="380" y="384" text-anchor="middle" class="t1">④ 產出與更新設計進度</text>
+<text x="380" y="401" text-anchor="middle" class="t2">進度表＋設計進度摘要 Email</text>
+<line x1="380" y1="414" x2="380" y2="434" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+
+<!-- step 5 human -->
+<text x="380" y="448" text-anchor="middle" class="hk">★ 人工把關</text>
+<rect x="250" y="454" width="260" height="52" rx="8" fill="#fff1db" stroke="#e67700" stroke-width="2.6"/>
+<text x="380" y="476" text-anchor="middle" class="t1">⑤ PM 人工最終確認</text>
+<text x="380" y="493" text-anchor="middle" class="t2">完成率／送審狀態／權責把關</text>
+<line x1="380" y1="506" x2="380" y2="524" stroke="#555" stroke-width="1.6" marker-end="url(#aa)"/>
+<text x="392" y="520" class="ok">通過</text>
+
+<!-- end / output -->
+<rect x="250" y="526" width="260" height="52" rx="8" fill="#e6f6ea" stroke="#2b8a3e" stroke-width="1.6"/>
+<text x="380" y="548" text-anchor="middle" class="t1">結束：發送設計進度週報</text>
+<text x="380" y="565" text-anchor="middle" class="t2">業主與專案團隊</text>
+
+<!-- error path from PM check -->
+<line x1="510" y1="480" x2="560" y2="480" stroke="#c92a2a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ra)"/>
+<text x="512" y="472" class="ng">出錯</text>
+<rect x="562" y="452" width="178" height="56" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.6"/>
+<text x="651" y="476" text-anchor="middle" class="t1">PM 負責修正</text>
+<text x="651" y="494" text-anchor="middle" class="t2">補登／更正後補發</text>
+<polyline points="651,508 651,586 230,586 230,480 248,480" fill="none" stroke="#868e96" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#aa)"/>
+<text x="440" y="604" text-anchor="middle" class="rt">補正後重新送回確認</text>
+</svg>
+</div>
+</section>
+<footer>AIDC.work ｜ 黃燕忠｜AI發展顧問 ｜ v0.2.1｜A4 直式單頁</footer>
 </main>
 </body>
 </html>
