@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每週專案設計進度表彙總｜學習單｜AI 系統開發入門班</title>
+<style>
+:root{--ink:#1f2933;--mut:#5f6b7a;--line:#d9dee5;--brand:#0b4f8a;--hum:#e67700}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#e8ecf1;color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;line-height:1.55;font-size:14px}
+.page{max-width:920px;margin:24px auto;padding:22px 22px 16px;background:#fff;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.eyebrow{font-size:13px;color:var(--mut);margin:0 0 8px}
+.card-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.card-h h1{margin:0;font-size:24px;color:var(--ink);font-weight:800}
+.badge{background:var(--brand);color:#fff;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:700}
+.tag{background:#eef2f7;color:var(--mut);border-radius:14px;padding:2px 10px;font-size:12px}
+table.fields{width:100%;border-collapse:collapse;font-size:14px}
+.fields th,.fields td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left}
+.fields th{width:26%;background:#f3f6fa;font-weight:700;color:var(--ink)}
+.no{display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background:var(--brand);color:#fff;font-size:11px;margin-right:6px}
+.fields td ul{margin:4px 0 0;padding-left:20px}
+.fields td li{margin:2px 0}
+.fields td p{margin:0 0 6px}
+.fields td p:last-child{margin-bottom:0}
+.sub{color:var(--mut);font-size:13px}
+.flowwrap{margin-top:0;border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;padding:12px;background:#fafbfc}
+.flowcap{font-weight:700;font-size:14px;margin-bottom:8px}
+.legend{display:flex;flex-wrap:wrap;gap:10px 14px;font-size:12px;color:#495057;margin-bottom:10px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:5px;vertical-align:-2px;border:1.5px solid}
+.legend .start{background:#1e3a5f;border-color:#1e3a5f}
+.legend .sop{background:#d6eaf8;border-color:#3498db}
+.legend .dec{background:#fef9e7;border-color:#f1c40f;border-radius:2px;transform:rotate(45deg);width:11px;height:11px}
+.legend .hum{background:#fdecea;border-color:#e74c3c;border-width:2px}
+.flowimg{display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+footer{margin-top:14px;padding-top:8px;border-top:1px solid var(--line);text-align:right;color:var(--mut);font-size:12px}
+@media (max-width:640px){
+ .page{margin:0;border-radius:0;padding:16px 12px}
+ .fields th{width:34%}
+ .card-h h1{font-size:20px}
+}
+@page{size:A4;margin:12mm 10mm}
+@media print{
+ body{background:#fff}
+ .page{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0}
+ .fields tr{break-inside:avoid}
+ .flowwrap{break-before:page}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<p class="eyebrow">大躍 Northgo｜AI 系統開發入門班｜講師：黃燕忠（AI發展顧問）｜填好的學習單</p>
+<header class="card-h">
+  <span class="badge">我的專案</span>
+  <h1>每週專案設計進度表彙總</h1>
+  <span class="tag">專案經理（PM）</span>
+</header>
+
+<table class="fields">
+<tr>
+  <th><span class="no">0</span>主題名稱</th>
+  <td><b>每週專案設計進度表彙總</b><br><span class="sub">建築師事務所｜各設計階段（概念／方案／細部／協助發包）與施工階段圖說送審之 PM 管理範疇</span></td>
+</tr>
+<tr>
+  <th><span class="no">1</span>誰在做、每週多久？</th>
+  <td>
+    <p><b>執行者：</b>專案經理（PM）</p>
+    <p><b>耗費時間：</b>每週五下午固定，約 <b>3 小時</b>（盤點各設計階段完成率、彙整顧問圖面介面與審查送審紀錄）。</p>
+  </td>
+</tr>
+<tr>
+  <th><span class="no">2</span>輸入：資料從哪來？格式一致嗎？</th>
+  <td>
+    <p><b>資料來源：</b></p>
+    <ul>
+      <li>內部設計團隊在各階段（概念設計、方案設計、細部設計、協助發包）的圖檔進度回報</li>
+      <li>複委託設計顧問（結構、機電等）寄回的圖面介面與檢討意見</li>
+      <li>施工階段營造廠送審之施工圖與材料審查紀錄</li>
+    </ul>
+    <p style="margin-top:8px"><b>格式一致性：不一致。</b>包含 AutoCAD／Revit 圖檔清單、顧問 PDF 檢討意見、營造廠送審追蹤表，以及各類通訊軟體的零碎反饋，需由 PM 人工整理並統一換算為進度數據。</p>
+  </td>
+</tr>
+<tr>
+  <th><span class="no">3</span>輸出：要交出什麼？怎樣算做對？</th>
+  <td>
+    <p><b>交付成果：</b></p>
+    <ul>
+      <li>標準化《每週專案設計進度表》（Excel／PDF）</li>
+      <li>《設計進度摘要 Email》發送給業主與專案團隊</li>
+    </ul>
+    <p style="margin-top:8px"><b>驗收標準（怎樣算做對）：</b></p>
+    <ul>
+      <li>各設計階段（概念、方案、細部、發包）預定與實際完成比例計算精準，關鍵里程碑日期無誤</li>
+      <li>施工階段營造廠圖說與材料送審狀態（核定、退件、待審）完整登錄，無遺漏逾期未審項目</li>
+      <li>數據與實際圖檔產出狀態 100% 吻合，無漏抓或誤植</li>
+    </ul>
+  </td>
+</tr>
+<tr>
+  <th><span class="no">4</span>何時要人接手？出錯誰負責？</th>
+  <td>
+    <p><b>必須人接手（例外處理／專業判斷）：</b></p>
+    <ul>
+      <li><b>重大設計變更：</b>業主提出大幅度修改，影響原定設計方向或時程</li>
+      <li><b>觸及法規紅線：</b>涉及建蔽率、容積率、消防或都審等法規限制，需專業判斷</li>
+      <li><b>送審退件爭議：</b>營造廠提送之施工圖或材料不符設計規範，產生退件與修正爭議</li>
+    </ul>
+    <p style="margin-top:6px">以上均由 <b>主持建築師</b>親自評估法規與設計專業，並出面與業主或營造廠協商定案。</p>
+    <p style="margin-top:8px"><b>出錯權責：</b>資料漏抓、送審狀態漏登或進度數據誤植 → 由負責彙整把關的 <b>專案經理（PM）</b>修正並補發週報。</p>
+  </td>
+</tr>
+<tr>
+  <th><span class="no">5</span>工作流程圖</th>
+  <td>開始（每週五下午）→ 設計與送審資料收集 → 數據整理與清洗 → 設計與法規檢核（重大變更／法規紅線／退件爭議則主持建築師接手）→ 產出與更新設計進度 → PM 人工最終確認 → 發送設計進度週報給業主與專案團隊</td>
+</tr>
+</table>
+
+<div class="flowwrap">
+  <div class="flowcap"><span class="no">5</span>工作流程圖｜每週專案設計進度表彙總</div>
+  <div class="legend">
+    <span><i class="start"></i>開始／結束</span>
+    <span><i class="sop"></i>標準作業（SOP）</span>
+    <span><i class="dec"></i>人機協作判斷</span>
+    <span><i class="hum"></i>主持建築師接手</span>
+  </div>
+  <img class="flowimg" src="assets/weekly-design-progress-flowchart.jpg" width="720" height="964" alt="每週專案設計進度表彙總 — 工作流程圖：每週五下午開始，經資料收集、數據清洗、設計與法規檢核（必要時主持建築師接手）、產出進度表與摘要 Email、PM 最終確認後發送週報">
+</div>
+
+<footer>AIDC.work ｜ 黃燕忠｜AI發展顧問 ｜ v0.2.0</footer>
+</main>
+</body>
+</html>
